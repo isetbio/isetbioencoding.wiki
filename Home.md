@@ -2,10 +2,10 @@ Welcome!
 
 This repository contains scripts we used to create many of the components in this Chapter:
 
-    Chapter Title: Visual Encoding 
-    Authors:       Wandell, Brainard, Cottaris
-    Book Title:    _Circadian Rhythms or something_
-    Editor:        Spitschan
+    Visual Encoding 
+    Wandell, Brainard, Cottaris
+    In _Circadian Rhythms or something_
+    Editor, Spitschan
 
-This wiki simply links to web pages that show the scripts.
+This wiki links to web pages of the scripts for many of the figures.  Use the links at the right panel to navigate through the figure pages.
 
