@@ -1,1 +1,1 @@
-[**Fig3_displays**](https://htmlpreview.github.io/?https://github.com/ISETBIO/isetspitschang/blob/master/Fig3_ls_displays.html)
+[**Fig3_displays**](https://htmlpreview.github.io/?https://github.com/isetbio/isetspitschan/blob/main/Fig3_ls_displays.html)
