@@ -1,6 +1,6 @@
 Welcome!
 
-This repository contains scripts we used to create many of the components in this Chapter:
+This repository contains scripts we used to create many of the image components in this book chapter:
 
     Visual Encoding 
     Wandell, Brainard, Cottaris
@@ -8,5 +8,7 @@ This repository contains scripts we used to create many of the components in thi
     Editor, Spitschan
     Forthcoming
 
-This wiki links to web pages of the scripts for many of the figures.  Use the links at the right panel to navigate through the figure pages.
+The links here point to the scripts.  Use the links at the right panel to navigate through the figure pages.
+
+Brian Wandell
 
