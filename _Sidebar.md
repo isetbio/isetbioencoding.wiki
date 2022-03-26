@@ -1,1 +1,3 @@
-[**Fig3_displays**](https://htmlpreview.github.io/?https://github.com/isetbio/isetspitschan/blob/main/Fig3_ls_displays.html)
+[**Displays**](https://htmlpreview.github.io/?https://github.com/isetbio/isetspitschan/blob/main/DisplayFigures.html)
+[**Optics**](https://htmlpreview.github.io/?https://github.com/isetbio/isetspitschan/blob/main/OpticsFigures.html)
+[**Transduction**](https://htmlpreview.github.io/?https://github.com/isetbio/isetspitschan/blob/main/FundamentalsFigures.html)
