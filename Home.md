@@ -1,7 +1,5 @@
 Welcome!
 
-This repository contains scripts we used to create many of the image components in this book chapter:
-
     Visual Encoding 
     Wandell, Brainard, Cottaris
     In "Visual and circadian neuroscience"
@@ -14,6 +12,8 @@ sensitive neurons. In recent years, new instrumentation has enabled scientists t
 
 ***
 
-Use the links in the right panel to navigate through the code that generated figure components in the chapter.
+This repository contains scripts we used to create many of the image components in this book chapter. Use the links in the right panel to navigate through the code that generated figure components in the chapter.
+
+To run the scripts, you will need to have Matlab and download ISETBio onto your Matlab path.
 
 
