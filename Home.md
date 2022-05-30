@@ -1,4 +1,3 @@
-Welcome!
 
     Visual Encoding 
     Wandell, Brainard, Cottaris
