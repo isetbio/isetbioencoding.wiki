@@ -11,7 +11,7 @@ sensitive neurons. In recent years, new instrumentation has enabled scientists t
 
 ***
 
-This repository contains scripts we used to create many of the image components in this book chapter. Use the links in the right panel to navigate through the code that generated figure components in the chapter.
+This repository contains scripts we used to create many of the image components in this book chapter. Use the links in the right panel to navigate through the code that generated figure components in the chapter.  A few are shown here.
 
 To run the scripts, you will need to have Matlab and download ISETBio onto your Matlab path.
 
@@ -19,3 +19,4 @@ To run the scripts, you will need to have Matlab and download ISETBio onto your 
 
 ![image](https://github.com/user-attachments/assets/f6cbed79-3694-41a7-aa23-8e98318b4b36)
 
+![image](https://github.com/user-attachments/assets/3daaae05-dd27-4cd0-b501-30bb2266d131)
