@@ -17,4 +17,5 @@ To run the scripts, you will need to have Matlab and download ISETBio onto your 
 
 ![image](https://github.com/user-attachments/assets/f4b58a7b-681c-4059-91a6-fca2d6aedda8)
 
+![image](https://github.com/user-attachments/assets/f6cbed79-3694-41a7-aa23-8e98318b4b36)
 
